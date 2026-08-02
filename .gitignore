@@ -1,0 +1,8 @@
+/build/
+/dist/
+/models/
+/third_party/
+/scripts/share-netference.ps1
+*.gguf
+*.log
+*.zip
